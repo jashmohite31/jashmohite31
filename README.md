@@ -18,13 +18,6 @@ I enjoy exploring technology, solving problems, and transforming creative ideas 
 
 ---
 
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jashmohite31)
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohitejash06@gmail.com)
-
----
-
 # 💻 Tech Stack
 
 ### 👨‍💻 Programming Languages
