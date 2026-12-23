@@ -21,15 +21,15 @@ I enjoy exploring technology, solving problems, and transforming creative ideas 
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/jashmohite31">
-<img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
-<a href="mailto:j@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
-</a>
-<a href="https://github.com/jashmohite31">
-<img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-</a>
+  <a href="https://linkedin.com/in/jashmohite31">
+    <img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
+  </a>
+  <a href="mailto:j@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8" />
+  </a>
+  <a href="https://github.com/jashmohite31">
+    <img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  </a>
 </p>
 
 ---
@@ -46,14 +46,15 @@ I enjoy exploring technology, solving problems, and transforming creative ideas 
 ### 🌐 Frontend Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-0B1120?style=flat-square&logo=html5&logoColor=38BDF8)
+![CSS3](https://img.shields.io/badge/CSS3-0B1120?style=flat-square&logo=css3&logoColor=38BDF8)
 ![React](https://img.shields.io/badge/React-0B1120?style=flat-square&logo=react&logoColor=38BDF8)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1120?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 ![EJS](https://img.shields.io/badge/EJS-0B1120?style=flat-square&logo=ejs&logoColor=38BDF8)
 ![Vite](https://img.shields.io/badge/Vite-0B1120?style=flat-square&logo=vite&logoColor=38BDF8)
 
 ### ⚙️ Backend Development
 
-![NodeJS](https://img.shields.io/badge/Node.js-0B1120?style=flat-square&logo=nodedotjs&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-0B1120?style=flat-square&logo=nodedotjs&logoColor=38BDF8)
 ![Express.js](https://img.shields.io/badge/Express.js-0B1120?style=flat-square&logo=express&logoColor=38BDF8)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0B1120?style=flat-square&logo=fastapi&logoColor=38BDF8)
 ![Socket.io](https://img.shields.io/badge/Socket.io-0B1120?style=flat-square&logo=socketdotio&logoColor=38BDF8)
@@ -85,13 +86,13 @@ I enjoy exploring technology, solving problems, and transforming creative ideas 
 ![Jira](https://img.shields.io/badge/Jira-0B1120?style=flat-square&logo=jira&logoColor=38BDF8)
 ![Trello](https://img.shields.io/badge/Trello-0B1120?style=flat-square&logo=trello&logoColor=38BDF8)
 ![Linux](https://img.shields.io/badge/Linux-0B1120?style=flat-square&logo=linux&logoColor=38BDF8)
-![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-0B1120?style=flat-square&logo=windows-terminal&logoColor=38BDF8)
+![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-0B1120?style=flat-square&logo=windowsterminal&logoColor=38BDF8)
 
 ### 🔬 Other Technologies
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-0B1120?style=flat-square&logo=opencv&logoColor=38BDF8)
 ![CUDA](https://img.shields.io/badge/CUDA-0B1120?style=flat-square&logo=nvidia&logoColor=38BDF8)
-![Apache Tomcat](https://img.shields.io/badge/Tomcat-0B1120?style=flat-square&logo=apachetomcat&logoColor=38BDF8)
+![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-0B1120?style=flat-square&logo=apachetomcat&logoColor=38BDF8)
 ![Maven](https://img.shields.io/badge/Maven-0B1120?style=flat-square&logo=apachemaven&logoColor=38BDF8)
 ![WordPress](https://img.shields.io/badge/WordPress-0B1120?style=flat-square&logo=wordpress&logoColor=38BDF8)
 
@@ -120,12 +121,12 @@ I enjoy exploring technology, solving problems, and transforming creative ideas 
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jashmohite31&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jashmohite31&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jashmohite31&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jashmohite31&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-<img width="70%" src="https://streak-stats.demolab.com?user=jashmohite31&theme=tokyonight&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=jashmohite31&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -133,17 +134,17 @@ I enjoy exploring technology, solving problems, and transforming creative ideas 
 ## ✍️ Developer Quote
 
 <p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </p>
 
 ---
 
 <p align="center">
-<i>"Think. Build. Solve. Repeat."</i>
-<br/>
-⭐ Thanks for visiting my profile!
+  <i>"Think. Build. Solve. Repeat."</i>
+  <br/>
+  ⭐ Thanks for visiting my profile!
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=jashmohite31&label=Profile%20Views&color=38BDF8&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=jashmohite31&label=Profile%20Views&color=38BDF8&style=flat" />
 </p>
