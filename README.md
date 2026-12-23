@@ -2,19 +2,19 @@
 
 ### 💻 Computer Science Student | Aspiring Software Developer
 
-I enjoy exploring technology, solving problems, and transforming creative ideas into practical software solutions.
+*Turning ideas into solutions through code, creativity, and continuous learning.*
 
 ---
 
 ## 💫 About Me
 
-- 🎓 Computer Science student passionate about technology and innovation.
-- 💡 I love thinking of solutions and turning ideas into reality.
-- 💻 Interested in Software Development, Full-Stack Development and Problem Solving.
-- ☁️ Exploring Cloud Computing and Google Cloud Platform.
-- 📊 Learning Data Analytics and emerging technologies.
-- 🚀 Building projects to strengthen my practical development skills.
-- 🎯 Focused on continuous learning and becoming a skilled software developer.
+🎓 Computer Science student passionate about technology and innovation.  
+💡 I enjoy thinking of solutions and transforming ideas into practical applications.  
+💻 Interested in software development, full-stack development, and problem-solving.  
+☁️ Exploring cloud computing and Google Cloud Platform.  
+📊 Learning data analytics and emerging technologies.  
+🚀 Building projects to improve my practical development skills.  
+🎯 Focused on becoming a skilled software developer.
 
 ---
 
@@ -22,78 +22,86 @@ I enjoy exploring technology, solving problems, and transforming creative ideas 
 
 <p align="left">
 <a href="https://linkedin.com/in/jashmohite31">
-<img src="https://img.shields.io/badge/LINKEDIN-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
 </a>
 <a href="mailto:mohitejash06@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8" />
 </a>
 <a href="https://github.com/jashmohite31">
-<img src="https://img.shields.io/badge/GITHUB-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" />
 </a>
 </p>
 
 ---
 
-## 💻 Tech Stack & Tools
+## 💻 Tech Stack & Technologies
 
 ### 👨‍💻 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,java,python,js&theme=dark" />
+</p>
 
 ### 🌐 Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,react,tailwind,vite&theme=dark" />
+<img src="https://img.shields.io/badge/EJS-0B1120?style=for-the-badge&logo=ejs&logoColor=38BDF8" />
+</p>
 
 ### ⚙️ Backend Development
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
+<img src="https://img.shields.io/badge/Socket.io-0B1120?style=for-the-badge&logo=socketdotio&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Nodemon-0B1120?style=for-the-badge&logo=nodemon&logoColor=38BDF8" />
+</p>
 
 ### 🗄️ Database & Data Analytics
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,python&theme=dark" />
+<img src="https://img.shields.io/badge/Pandas-0B1120?style=for-the-badge&logo=pandas&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/NumPy-0B1120?style=for-the-badge&logo=numpy&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Matplotlib-0B1120?style=for-the-badge&logo=python&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Power_BI-0B1120?style=for-the-badge&logo=powerbi&logoColor=38BDF8" />
+</p>
 
 ### ☁️ Cloud & Deployment
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+<p>
+<img src="https://skillicons.dev/icons?i=gcp,vercel,netlify&theme=dark" />
+<img src="https://img.shields.io/badge/Render-0B1120?style=for-the-badge&logo=render&logoColor=38BDF8" />
+</p>
 
 ### 🛠️ Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=flat-square&logo=windows-terminal&logoColor=white)
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva,linux&theme=dark" />
+<img src="https://img.shields.io/badge/Jira-0B1120?style=for-the-badge&logo=jira&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Trello-0B1120?style=for-the-badge&logo=trello&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Windows_Terminal-0B1120?style=for-the-badge&logo=windowsterminal&logoColor=38BDF8" />
+</p>
 
 ### 🔬 Other Technologies
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+
+<p>
+<img src="https://skillicons.dev/icons?i=opencv,wordpress&theme=dark" />
+<img src="https://img.shields.io/badge/CUDA-0B1120?style=for-the-badge&logo=nvidia&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Apache_Tomcat-0B1120?style=for-the-badge&logo=apachetomcat&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Apache_Maven-0B1120?style=for-the-badge&logo=apachemaven&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Cisco-0B1120?style=for-the-badge&logo=cisco&logoColor=38BDF8" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-- 🛰️ **Space Debris Monitoring** – Exploring software-based solutions for monitoring and analyzing space debris.
-- 💻 **Software Development Projects** – Building applications to improve my programming and development skills.
+### 🛰️ Space Debris Monitoring
+Exploring software-based solutions to monitor, analyze, and visualize space debris to support safer space operations.
+
+### 💻 Software Development Projects
+Building practical applications to strengthen programming, problem-solving, and software engineering skills.
 
 *More projects coming soon!*
 
@@ -133,11 +141,10 @@ I enjoy exploring technology, solving problems, and transforming creative ideas 
 
 <p align="center">
 <i>"Think. Build. Solve. Repeat."</i>
-<br/>
+<br/><br/>
 ⭐ Thanks for visiting my profile!
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=jashmohite31&label=Profile%20Views&color=38BDF8&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=jashmohite31&label=PROFILE%20VIEWS&color=38BDF8&style=for-the-badge" />
 </p>
-make changes in this
